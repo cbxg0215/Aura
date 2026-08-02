@@ -1,0 +1,58 @@
+# =============================================
+# Unreal Engine 5 - .gitignore
+# =============================================
+
+# --- IDE / Editor ---
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Unreal Engine Generated Files ---
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# --- Unreal Engine Solution/Project generated ---
+*.sln
+*.slnx
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# --- Content / Assets ---
+# Usually you want to track Content/, but these are generated/don't need tracking
+# Uncomment if appropriate for your workflow:
+# Content/__ExternalActors__/
+# Content/__ExternalObjects__/
+
+# --- Plugins (compiled binaries) ---
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# --- Platform Specific ---
+# Uncomment as needed
+# *.ipa
+# *.apk
+# *.obb
+
+# --- Misc ---
+*.log
+*.tmp
+*.pid
+*.pidb
+Thumbs.db
+Desktop.ini
+
+# --- Pak & Package ---
+*.pak
+*.utoc
+*.ucas
+*.sig
+
+# Python
+__pycache__/
+*.pyc
